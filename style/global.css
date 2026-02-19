@@ -25,3 +25,25 @@ body{
     overflow: hidden;
     padding: 20px;
 }
+
+label{
+    font: var(--body-sm);
+    color: var(--text-body);
+}
+
+.full{
+    display: grid;
+    grid-column: 1/ -1;
+}
+
+::placeholder{
+    color: #869198;
+}
+
+input{
+    appearance: none;
+}
+
+fieldset{
+    border: none;
+}

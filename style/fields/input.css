@@ -1,0 +1,43 @@
+input[type= "text"]{
+    border-radius: 8px;
+    border: solid 1px #363B40;
+    height: 3rem;
+    background-color: #1C1F21;
+    color: var(--text-heading);
+    padding: 13px 16px;
+}
+
+textarea{
+    border-radius: 8px;
+    border: solid 1px #363B40;
+    background-color: #1C1F21;
+    color: var(--text-heading);
+    padding: 13px 16px;
+    height: auto;        
+    min-height: 6rem;    
+    resize: vertical;    
+}
+
+input[type = "date"]{
+    position: relative;
+    
+    color: #869198;
+    background-color: #1C1F21;
+    border-radius: 8px;
+    border: solid 1px #363B40;
+
+    padding: 13px 16px;
+    
+    cursor: pointer;
+
+    &::-webkit-calendar-picker-indicator{
+        opacity: 0;
+    }
+    
+}
+
+input[type="text"]:focus, textarea:focus, input[type= "date"]:focus-within{
+    outline: none;
+    border: solid 1px #59B2FF;
+    border-radius: 0.5rem;
+}

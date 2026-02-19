@@ -36,3 +36,18 @@ main{
         }
     }
 }
+
+aside{
+    background-color: #212427;
+     padding: 5rem 8.125rem;
+
+     overflow: auto;
+   
+    & h2{
+        text-align: left;
+        padding-bottom: 2.5rem;
+
+        font: var(--heading-md);
+        color: var(--text-heading);
+    }
+}
