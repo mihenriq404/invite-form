@@ -1,4 +1,4 @@
-input[type= "text"]{
+input[type= "text"], input[type="email"], input[type="tel"]{
     border-radius: 8px;
     border: solid 1px #363B40;
     height: 3rem;
