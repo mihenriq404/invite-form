@@ -18,6 +18,8 @@
     --body-md: 400 1rem var(--font-family-3);
     --body-sm: 400 0.875rem var(--font-family-3);
     --body-xs: 400 0.75rem var(--font-family-3);
+
+    --placeholder: #869198;
 }
 
 body{
@@ -46,4 +48,9 @@ input{
 
 fieldset{
     border: none;
+}
+
+legend{
+    font: var(--heading-sm);
+    color: var(--text-heading);
 }

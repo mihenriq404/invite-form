@@ -31,3 +31,104 @@
 #online:checked + label {
   display: block;
 }
+
+.color-picker .type-options {
+  display: flex;             
+  gap: 2rem;                
+  height: auto;              
+  padding-top: 1rem;
+}
+
+
+.color-picker .type-options input[type="radio"] {
+  display: none;
+}
+
+
+.color-picker .type-options label.color {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;         /* deixa redondo */
+  border: 5px solid #363B40;  /* borda padrão */
+  cursor: pointer;
+  box-sizing: border-box;     /* borda conta no tamanho */
+}
+
+
+.color-picker .type-options input[type="radio"]:checked + label.color {
+  border-color: #2D3136;
+  box-shadow: 0 0 0 2px #59B2FF;
+}
+
+
+.color-blue       { background-color: #59B2FF; }
+.color-purple     { background-color: #6A3DE8; }
+.color-magenta    { background-color: #B84592; }
+.color-pink       { background-color: #F06292; }
+.color-hot-pink   { background-color: #FF4B8B; }
+.color-red        { background-color: #FF4B4B; }
+.color-orange     { background-color: #FF914D; }
+.color-gold       { background-color: #FFC857; }
+.color-yellow     { background-color: #FFE066; }
+.color-green      { background-color: #2ECC71; }
+.color-light-blue { background-color: #6ED3FF; }
+
+
+
+.theme-options{
+  display: grid;                                
+  grid-template-columns: repeat(4, minmax(0, 1fr)); 
+  gap: 0.75rem;                                       
+}
+
+.theme-card{
+  position: relative;
+}
+
+
+.theme-card input[type="radio"]{
+  position: absolute;
+  inset: 0;
+  opacity: 0;          
+  cursor: pointer;
+}
+
+
+.theme-card .theme-content{
+  background-color: #363B40;   
+  border: 1px solid #2D3136;   
+  border-radius: 0.75rem;      
+  padding-block: 0.25rem 0.5rem;  
+  padding-inline: 0.25rem;           
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.15 ease, transform 0.2s ease;
+}
+
+
+.theme-card .image-wrapper{
+  border-radius: 0.5rem;
+  overflow: hidden;    
+
+  & img{
+    display: block;
+    object-fit: cover;
+    width: 100%;
+  }
+}
+
+
+.theme-card figcaption{
+  font: var(--body-sm);
+  color: var(--text-heading);
+  text-align: center;
+}
+
+
+.theme-card:has(input[type="radio"]:checked) .theme-content{
+  border-color: #59B2FF;
+  box-shadow: 0 0 0 2px #59B2FF;
+  transform: translateY(-2px);
+}

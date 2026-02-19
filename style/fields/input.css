@@ -41,3 +41,58 @@ input[type="text"]:focus, textarea:focus, input[type= "date"]:focus-within{
     border: solid 1px #59B2FF;
     border-radius: 0.5rem;
 }
+
+    .extras{
+        display: flex;   
+        margin-top: 1.75rem;
+        align-items: center;
+    }
+
+    .style-invite,
+    .bg-photo{
+    flex: 1;              
+    }
+
+
+.style-invite{
+    padding-block: 1.75rem;
+
+    label{
+        display: inline-block;
+        padding-bottom: 0.75rem;
+
+    }
+
+    & .style-wrapper{
+        display: flex;
+        gap: 12px;
+        align-items: center;
+
+        span{
+            color: var(--text-heading);
+            font: var(--body-sm);
+        }
+    }
+}
+
+.bg-photo{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    & .img-file{
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        & span{
+            font: var(body-md);
+            color: var(--placeholder);
+            
+        }
+
+    }
+
+    & .img-file input[type = "file"]{
+        display: none;
+    }
+}
