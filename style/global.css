@@ -19,3 +19,9 @@
     --body-sm: 400 0.875rem var(--font-family-3);
     --body-xs: 400 0.75rem var(--font-family-3);
 }
+
+body{
+    background-color: #1E1E1E;
+    overflow: hidden;
+    padding: 20px;
+}
