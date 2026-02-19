@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --text-body: #C8CDD0;
+    --text-heading: #F9F9F9;
+
+    --font-family-1: "Leckerli One", cursive;
+    --font-family-2:"Baloo 2", sans-serif;
+    --font-family-3: "Open Sans", sans-serif;
+    
+    --logo: 400 2.5rem var(--font-family-1);
+    --heading-md: 800 1.75rem var(--font-family-2);
+    --heading-sm: 800 1.125rem var(--font-family-2);
+    --body-md: 400 1rem var(--font-family-3);
+    --body-sm: 400 0.875rem var(--font-family-3);
+    --body-xs: 400 0.75rem var(--font-family-3);
+}
