@@ -41,7 +41,7 @@
     }
 }
 
-/*secttion contact*/
+/*section contact*/
 #contact{
 
     display: grid;
@@ -57,3 +57,16 @@
         gap: 0.75rem;
     }
 }
+
+#terms{
+    padding-top: 5.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.54rem;
+    
+    .check-wrapper{
+        display: flex;
+        gap: 0.75rem;    
+    }
+}
+

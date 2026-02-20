@@ -48,6 +48,10 @@ fieldset{
     border: none;
 }
 
+input{
+    appearance: none;
+}
+
 legend{
     font: var(--heading-sm);
     color: var(--text-heading);
