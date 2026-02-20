@@ -43,9 +43,6 @@ label{
     font: var(--body-md);
 }
 
-input{
-    appearance: none;
-}
 
 fieldset{
     border: none;
