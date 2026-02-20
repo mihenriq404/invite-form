@@ -40,3 +40,20 @@
         padding-bottom: 1rem;
     }
 }
+
+/*secttion contact*/
+#contact{
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+
+    .title{
+        padding-top: 1.5rem;
+    }
+    .input-wrapper{
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+}

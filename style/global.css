@@ -40,6 +40,7 @@ label{
 
 ::placeholder{
     color: #869198;
+    font: var(--body-md);
 }
 
 input{
